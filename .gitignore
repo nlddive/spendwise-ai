@@ -1,0 +1,10 @@
+# node_modules, build çıktıları, ortam değişkenleri ve yerel dosyalar Git dışında tutulur.
+node_modules
+.next
+out
+coverage
+playwright-report
+test-results
+.env*
+!.env.example
+.DS_Store
